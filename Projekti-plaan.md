@@ -1,0 +1,29 @@
+Projekti plaan aines Tarkvaratehnika(IDK0071)
+
+Git: https://github.com/ErgoA/tarkvaratehnika
+
+Liikmed: Ergo Altin, Karl-Erik Karu, Karl Urbanik
+
+**Eesmärk**
+
+Projekti eesmärgiks on luua veebipõhine tarkvara (esialgu jalgpalli) võistluste loomiseks ning haldamiseks.
+
+Iteratsioonid
+1.	Iteratsioon – Veebilehe prototüüp
+*	Kasutaja saab registreerida konto(email, kasutajanimi, parool)
+* 	Kasutaja autentimine (veasõnumid vale kasutajanime ja/või parooli korral)
+* 	Kasutaja saab luua uue võistluse (lisada meeskonnad, mängijad)
+2.	Iteratsioon – Veebilehe valmistamine, Frontend ja Backend liidestus
+* 	Turniiri looja saab lisada mängude tulemused(skoor, väravalööjad)
+* 	Loodud võistluste nimekiri esilehel
+* 	Turniiri tulemuste kuvamine
+3.	Iteratsioon – Nice to have
+* 	Loosi tulemusest lähtuvalt genereeritakse ajakava
+* 	Kui turniir on loodud ja meeskonnad lisatud, on võimalik valida võistluse tüüp (liiga, alagrupid, single elimination)
+* 	Võistluse tüübist olenevalt loositakse meeskonnad omavahel vastamisi
+* 	Live mängud – turniiri haldajal on võimalus mängu tulemust redigeerida mängu ajal(skoor, väravalööjad, kaardid)
+* 	Turniiri statistika(Parimad väravalööjad, enim kollaseid kaarte, enim punaseid kaarte, enim clean sheete väravavahtide arvestuses)
+
+
+
+
