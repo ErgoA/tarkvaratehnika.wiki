@@ -1,0 +1,26 @@
+# Punktide jaotus iteratsiooni kaupa
+
+## 1. Iteratsioon = 106 punkti
+
+* Veebilehe tulemuste vaate loomine - 3p
+* Andmebaasi setup - 3p
+* Turniiri loomise funktsionaalsuse loomine - 8p
+* Andmebaasist tulemuste kuvamine - 8p
+* Meeskonna lisamise funktsionaalsus - 8p
+* meeskonnale mängijate lisamise funktsionaalsus - 8p
+* Andmevahetus andmebaasiga - 8p
+* mängude tulemuste haldamise funktsionaalsus - 20p
+* veebiteenuse loomine - 40p
+
+## 2. Iteratsioon = 151 punkti
+* MySQL andmebaasi loomine - 5p
+* Andmebaasist tulemuste kuvamine veebilehel - 13p
+* Andmete salvestamine andmebaasi - 13p
+* Uue turniiri loomise funktsioon - 20p
+* Uue meeskonna loomise funktsioon - 20p
+* Uue mängija loomise funktsioon - 20p
+* Uue võitluse loomise funktsioon - 20p
+* Tulemuste ja statistika muutmine - 40p
+
+## 3. Iteratsioon = ... punkti
+* Info tulekul
