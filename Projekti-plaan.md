@@ -2,11 +2,11 @@ Projekti plaan aines Tarkvaratehnika(IDK0071)
 
 Git: https://github.com/ErgoA/tarkvaratehnika
 
-Liikmed: Ergo Altin, Karl-Erik Karu, Karl Urbanik
+Liikmed: Ergo Altin, Karl-Erik Karu, Karl Urbanik, Deniss Harlamov
 
 **Eesmärk**
 
-Projekti eesmärgiks on luua veebipõhine tarkvara (esialgu jalgpalli) võistluste loomiseks ning haldamiseks.
+Projekti eesmärgiks on luua veebipõhine tarkvara jalgpalli võistluste loomiseks ning haldamiseks.
 
 Iteratsioonid
 1.	Iteratsioon – Veebilehe prototüüp
