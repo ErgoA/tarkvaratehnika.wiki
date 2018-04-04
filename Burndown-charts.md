@@ -1,1 +1,1 @@
-[[charts.png]]
+![Charts](https://ibb.co/e378Wc)
