@@ -1,1 +1,1 @@
-![Charts](https://ibb.co/e378Wc)
+![Charts](https://github.com/ErgoA/tarkvaratehnika/blob/master/tarkvaratehnika/Charts.png)
