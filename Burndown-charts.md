@@ -1,1 +1,1 @@
-asd
+[[images/charts.png]]
