@@ -1,1 +1,1 @@
-[[images/charts.png]]
+[[charts.png]]
