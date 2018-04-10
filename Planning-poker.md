@@ -21,7 +21,12 @@
 * Uue mängija loomise funktsioon - 20p
 * Statistika kuvamine - 20p
 * Mängude tulemuste haldamise funktsioon - 20p
-* Tulemuste ja statistika muutmine - 40p
+* Tulemuste ja statistika muutmine - 20p
 
-## 3. Iteratsioon = ... punkti
-* Info tulekul
+## 3. Iteratsioon = 98 punkti
+* Disaini muutmine - 5p
+* Koodi puhastamine - 13p
+* Mängijate ja turniiri haldamine - 20p
+* Statistika kuvamine - 20p
+* Testide kirjutamine - 20p
+* Tulemuste ja staistika muutmine - 20p
