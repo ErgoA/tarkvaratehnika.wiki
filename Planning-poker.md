@@ -19,6 +19,7 @@
 * Uue turniiri loomise funktsioon - 20p
 * Uue meeskonna loomise funktsioon - 20p
 * Uue mängija loomise funktsioon - 20p
+* Statistika kuvamine - 20p
 * Mängude tulemuste haldamise funktsioon - 20p
 * Tulemuste ja statistika muutmine - 40p
 
