@@ -13,13 +13,13 @@
 * veebiteenuse loomine - 40p
 
 ## 2. Iteratsioon = 151 punkti
-* MySQL andmebaasi loomine - 5p
+* MySQL andmebaasi loomine ja setup - 5p
 * Andmebaasist tulemuste kuvamine veebilehel - 13p
 * Andmete salvestamine andmebaasi - 13p
 * Uue turniiri loomise funktsioon - 20p
 * Uue meeskonna loomise funktsioon - 20p
 * Uue mängija loomise funktsioon - 20p
-* Uue võitluse loomise funktsioon - 20p
+* Mängude tulemuste haldamise funktsioon - 20p
 * Tulemuste ja statistika muutmine - 40p
 
 ## 3. Iteratsioon = ... punkti
