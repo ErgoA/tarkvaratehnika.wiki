@@ -1,1 +1,1 @@
-![Charts](https://github.com/ErgoA/tarkvaratehnika/blob/master/tarkvaratehnika/Charts2.png)
+![Charts](https://github.com/ErgoA/tarkvaratehnika/blob/master/tarkvaratehnika/Charts.png)
