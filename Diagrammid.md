@@ -1,0 +1,1 @@
+![](https://github.com/ErgoA/tarkvaratehnika/blob/master/tarkvaratehnika/%C3%95ige%20backend.PNG)
